@@ -1,0 +1,85 @@
+# 環境変数・設定ファイル
+.env
+.env.local
+.env.development
+.env.production
+*.env
+config.json
+config.yaml
+secrets.json
+
+# 認証情報
+**/keys/
+**/secrets/
+**/key
+**/secret
+**/token
+**/password
+**/credential
+
+# データベース・ログ
+*.db
+*.sqlite
+*.log
+logs/
+
+# 一時ファイル・キャッシュ
+tmp/
+temp/
+cache/
+node_modules/
+
+# Python固有
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# 仮想環境
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE・OS固有
+.vscode/settings.json
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Discord Bot固有
+bot.log
+*.log

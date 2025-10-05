@@ -1,0 +1,10 @@
+# Discord Bot 依存関係
+
+# Discord.py - Discord API クライアント
+discord.py>=2.3.0
+
+# Python-dotenv - 環境変数管理
+python-dotenv>=1.0.0
+
+# 型ヒントサポート（Python 3.8以下で必要）
+typing-extensions>=4.0.0
